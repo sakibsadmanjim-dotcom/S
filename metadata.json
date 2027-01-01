@@ -1,0 +1,6 @@
+{
+  "name": "TRADIFY",
+  "description": "Your personal offline trading journal and performance analytics app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
